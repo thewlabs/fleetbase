@@ -13,11 +13,11 @@
         "test": "node --test"
     },
     "dependencies": {
-        "scc-broker-client": "9.0.1",
+        "scc-broker-client": "9.2.1",
         "sc-errors": "^2.0.3",
         "socketcluster-server": "^17.4.1"
     },
     "devDependencies": {
-        "socketcluster-client": "^17.2.2"
+        "socketcluster-client": "^21.0.0"
     }
 }
