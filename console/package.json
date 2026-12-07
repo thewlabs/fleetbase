@@ -133,7 +133,7 @@
         "inter-ui": "^3.19.3",
         "loader.js": "^4.7.0",
         "normalize.css": "^8.0.1",
-        "postcss": "^8.4.41",
+        "postcss": "^8.5.27",
         "postcss-conditionals-renewed": "^1.0.0",
         "postcss-each": "^1.1.0",
         "postcss-import": "14.1.0",
